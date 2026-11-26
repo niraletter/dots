@@ -6,6 +6,8 @@
 -- Omarchy's standard touchpad scroll factor explicitly.
 hl.config({
   input = {
+    -- Mouse acceleration on (libinput adaptive profile). "flat" would turn it off.
+    accel_profile = "adaptive",
     touchpad = {
       natural_scroll = true,
       scroll_factor = 0.4,
@@ -18,6 +20,7 @@ hl.config({
 hl.device({
   name = "usb-gaming-mouse-",
   sensitivity = -0.5,
+  accel_profile = "adaptive",
 })
 
 -- Disable Caps Lock entirely (do nothing).
