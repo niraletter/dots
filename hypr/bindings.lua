@@ -25,6 +25,11 @@
 hl.unbind("SUPER + Q")
 hl.unbind("SUPER + grave")
 hl.unbind("SUPER + SHIFT + grave")
+-- The Quake console binds to the physical key above Tab (code:49), not the
+-- "grave" keysym, so the lines above never removed them. Drop both console
+-- binds so nothing seeds an agent in special:qconsole.
+hl.unbind("SUPER + code:49")
+hl.unbind("SUPER + SHIFT + code:49")
 -- Logitech MX Keys examples:
 -- o.bind("SUPER + SHIFT + S", nil, "omarchy-capture-screenshot")
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
