@@ -61,6 +61,12 @@ hl.animation({ leaf = "workspaces", enabled = true, speed = 2, spring = "niriWor
 hl.config({
   scrolling = {
     column_width = 0.5,
+
+    -- Hover-focus should not scroll the tape. With the default (0.4) a window
+    -- that is partly visible gets fitted into view as soon as the mouse enters
+    -- it, pushing the other windows off screen. Deliberate input (click,
+    -- SUPER+arrow, etc.) still scrolls the focused window into view.
+    follow_min_visible = 1.0,
   },
 })
 

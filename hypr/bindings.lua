@@ -57,7 +57,7 @@ hl.unbind("SUPER + B")
 hl.unbind("SUPER + SHIFT + B")
 hl.unbind("SUPER + SHIFT + ALT + B")
 o.bind("SUPER + B", "Browser", { launch = "google-chrome-stable" })
-o.bind("SUPER + SHIFT + B", "Browser private", { launch = "google-chrome-stable --incognito" })
+o.bind("SUPER + SHIFT + B", "Ladybird", { launch = "flatpak run org.ladybird.Ladybird" })
 
 hl.unbind("SUPER + RETURN")
 o.bind("SUPER + RETURN", "Foot", { launch = "foot" })

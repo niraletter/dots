@@ -7,6 +7,7 @@
       "name": "Omazed",
       "appearance": "dark",
       "style": {
+        "background.appearance": "opaque",
         "background": "#222222",
         "foreground": "#c2c2b0",
         "border": "#c2c2b01e",

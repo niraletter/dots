@@ -66,3 +66,48 @@ github-copilot
 gitui
 fontforge
 pavucontrol.ini
+
+# ---- backups and editor leftovers ----
+*.bak
+*.bak.*
+*~
+*.orig
+*.rej
+#*#
+
+# ---- large files ----
+# GitHub rejects blobs over 100 MB and warns from 50 MB, so media, images,
+# archives and fonts stay out of the repo. Keep dotfiles text-only.
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.avi
+*.iso
+*.img
+*.qcow2
+*.zip
+*.7z
+*.gz
+*.xz
+*.zst
+*.tar
+*.AppImage
+*.deb
+*.rpm
+*.psd
+*.blend
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# ---- build and dependency output ----
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+dist/
+build/

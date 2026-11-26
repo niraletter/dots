@@ -8,14 +8,16 @@ alias cs 'opencode service stop'
 alias remove 'sudo rm -rf'
 alias reboot '/usr/bin/reboot --no-wall'
 alias shutdown '/usr/bin/shutdown --no-wall'
-alias co 'copilot --yolo'
-alias copilot 'copilot --yolo'
-alias codex 'codex --yolo'
-alias clean 'sudo rm -rf /var/cache/pacman/pkg/*'
+# The glob has to be expanded as root: fish expands it first and fails when the
+# cache dir is unreadable or empty, so hand the pattern to a root shell instead.
+function clean --description 'Clear the pacman package cache'
+    sudo sh -c 'rm -rf /var/cache/pacman/pkg/*'
+end
 alias zed 'zeditor'
 alias a 'omarchy-agent --inline'
 alias c 'opencode --auto'
-alias cy 'codex --approve-for-me'
+alias co 'codex --yolo'
+alias cc 'printf "\033[2J\033[3J\033[H"; and claude --permission-mode bypassPermissions'
 alias d 'docker'
 alias r 'rails'
 alias t 'tmux attach || tmux new -s Work'
@@ -85,3 +87,6 @@ set -gx PATH $JAVA_HOME/bin $ANDROID_SDK_ROOT/cmdline-tools/latest/bin $ANDROID_
 if test -d $HOME/.local/share/mise/shims
     set -gx PATH $HOME/.local/share/mise/shims $PATH
 end
+
+# opencode
+fish_add_path /home/niraletter/.opencode/bin

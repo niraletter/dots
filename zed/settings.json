@@ -1,4 +1,17 @@
 {
+  "project_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "single_file_review": true,
+    "enable_feedback": false,
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
   "debugger": {
     "button": false
   },
@@ -19,15 +32,9 @@
   "buffer_font_size": 12.0,
   "ui_font_family": "JetBrainsMono Nerd Font",
   "agent_servers": {
-    "codex-acp": {
-      "default_config_options": {
-        "reasoning_effort": "medium",
-        "collaboration_mode": "default"
-      },
-      "type": "registry"
-    }
+    
   },
-  "disable_ai": false,
+  "disable_ai": true,
   "cli_default_open_behavior": "existing_window",
   "theme": "Omazed",
   "buffer_font_family": "JetBrainsMono Nerd Font",

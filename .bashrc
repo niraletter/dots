@@ -18,7 +18,8 @@ fi
 source "$OMARCHY_PATH/default/bash/rc"
 
 # Add your own exports, aliases, and functions below.
-alias co='copilot --yolo'
-alias copilot='copilot --yolo'
-alias codex='codex --yolo'
 alias clean='sudo rm -rf /var/cache/pacman/pkg/*'
+alias zed='zeditor'
+alias co='codex --yolo'
+alias cc='printf "\033[2J\033[3J\033[H" && claude --permission-mode bypassPermissions'
+. "$HOME/.cargo/env"
