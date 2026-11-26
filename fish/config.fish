@@ -8,11 +8,7 @@ alias cs 'opencode service stop'
 alias remove 'sudo rm -rf'
 alias reboot '/usr/bin/reboot --no-wall'
 alias shutdown '/usr/bin/shutdown --no-wall'
-# The glob has to be expanded as root: fish expands it first and fails when the
-# cache dir is unreadable or empty, so hand the pattern to a root shell instead.
-function clean --description 'Clear the pacman package cache'
-    sudo sh -c 'rm -rf /var/cache/pacman/pkg/*'
-end
+alias clean 'sudo rm -rf /var/cache/pacman/pkg/*'
 alias zed 'zeditor'
 alias a 'omarchy-agent --inline'
 alias c 'opencode --auto'
