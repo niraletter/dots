@@ -8,7 +8,12 @@ alias cs 'opencode service stop'
 alias remove 'sudo rm -rf'
 alias reboot '/usr/bin/reboot --no-wall'
 alias shutdown '/usr/bin/shutdown --no-wall'
-alias clean 'sudo rm -rf /var/cache/pacman/pkg/*'
+function clean --description 'Clear the pacman package cache'
+    set -l packages /var/cache/pacman/pkg/*
+    if set -q packages[1]
+        sudo rm -rf -- $packages
+    end
+end
 alias zed 'zeditor'
 alias a 'omarchy-agent --inline'
 alias c 'opencode --auto'
